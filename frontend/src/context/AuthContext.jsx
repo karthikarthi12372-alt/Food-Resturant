@@ -4,7 +4,7 @@ import axios from 'axios';
 export const AuthContext = createContext();
 
 // Set global base URL for API requests
-axios.defaults.baseURL = 'http://localhost:5002/api';
+axios.defaults.baseURL = 'https://food-resturant-id8o.onrender.com/api';
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
